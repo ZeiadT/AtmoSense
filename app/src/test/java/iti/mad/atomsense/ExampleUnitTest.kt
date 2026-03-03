@@ -1,4 +1,4 @@
-package iti.mad.atmosense
+package iti.mad.atomsense
 
 import org.junit.Test
 
