@@ -2,17 +2,18 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     alias { libs.plugins.serialization }
+    alias(libs.plugins.hilt)
     alias(libs.plugins.ksp)
 }
 
 android {
-    namespace = "iti.mad.atmosense"
+    namespace = "iti.mad.atomsense"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "iti.mad.atmosense"
+        applicationId = "iti.mad.atomsense"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
@@ -61,5 +62,10 @@ dependencies {
     implementation(libs.bundles.room)
     implementation(libs.clarity)
     implementation(libs.dotenv)
+    implementation(libs.hilt.android)
+    implementation(libs.bundles.retrofit)
+    implementation(libs.gson)
+    implementation(libs.androidx.compose.ui.text.google.fonts)
     ksp(libs.room.compiler)
+    ksp(libs.hilt.android.compiler)
 }
